@@ -62,3 +62,4 @@ tools/mpsa/.session/
 .playwright-mcp/
 __pycache__/
 *.pyc
+files/MPSA/
