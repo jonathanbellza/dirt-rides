@@ -55,3 +55,10 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# MPSA members-only content and session cookies (repo is public)
+files/MPSA-passes/
+tools/mpsa/.session/
+.playwright-mcp/
+__pycache__/
+*.pyc
