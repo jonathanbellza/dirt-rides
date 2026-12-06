@@ -63,3 +63,6 @@ tools/mpsa/.session/
 __pycache__/
 *.pyc
 files/MPSA/
+
+# Google Maps screenshots used to check road surfaces (Google imagery, repo is public)
+files/*/_snapshots/
