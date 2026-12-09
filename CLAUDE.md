@@ -8,6 +8,7 @@ This repo is new. Apart from a .NET `.gitignore`, it holds only the planning mat
 
 - `docs/lesotho-dec-2026.md`: the current Lesotho Dec 2026 trip plan, with decisions, fuel notes and open items. **Read this first** when the task is about that trip.
 - `tools/mpsa/scrape.py`: scraper for the MPSA mountain-pass guides (see "Mountain passes" below).
+- `tools/route-builder/satcheck.py`: satellite-imagery crops (Esri World Imagery) along a GPX route, for checking whether "dirt" is real road, a footpath or actually tar. `python -I tools/route-builder/satcheck.py <gpx> <out_dir> [--km 16,129] [--zoom 18]`, then view the montage JPGs. Needs Pillow; write output to a scratch folder, not the repo.
 - `tools/route-builder/routekit.py`: Python helpers for routing with gpx.studio's GraphHopper (motorbike profile, optional dirt bias), summarising surface mix, and writing gpx.studio-style GPX files with waypoints.
 
 There is no application code, build or test setup yet. Update this file when there is.
