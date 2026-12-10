@@ -53,8 +53,9 @@ Grades: A = easy gravel, B = good ADV riding, C = technical but doable in the dr
 ## Fuel notes
 
 - **Unreliable stations:** riders report that Semonkong's fuel is often dry and Thaba-Tseka's is sometimes patchy. Top up at Mantšonyane on Day 3.
-- **Longest gap if Semonkong is dry: about 235 km**, from Mantšonyane (Day 3 km 128) to Qacha's Nek (Day 4 km 115). Fill to the brim at Mantšonyane and carry the 5 L spare.
-- **Days 2–3:** Mokhotlong (Day 2 km 92) → Katse village (Day 3 km 20) is about 180 km.
+- **Longest gap if Semonkong is dry: about 266 km**, from Mantšonyane (Day 3 km 127) to Qacha's Nek (Day 4 km 115), including the 33 km Mohale Dam out-and-back. That is more than an F 900 GS's low-end range (about 250 km), and OpenStreetMap shows no other fuel in between. Without Mohale it's about **233 km**. So: fill to the brim at Mantšonyane, carry the 5 L spare, and **ride the Mohale detour only if Semonkong's fuel is confirmed** (phone Semonkong Lodge the day before). With Semonkong fuel, Semonkong → Qacha's Nek is only 115 km.
+- **Days 2–3:** Mokhotlong (Day 2 km 92) → Katse village (Day 3 km 19) is about 180 km. If Katse is dry, Mokhotlong → Thaba-Tseka (Day 3 km 80) is about **239 km**, within ~11 km of an F 900 GS's low-end range, so the spare would be needed.
+- **Day 3:** Thaba-Tseka (km 80) → Mantšonyane (km 127) is 47 km. Thaba-Tseka → Qacha's Nek is about 313 km in all (280 km without Mohale).
 - **Days 4–5:** Semonkong → Qacha's Nek garage (km 115) → **Matatiele** (Day 4 km 150) → Underberg Shell (Day 5 km 80): ~172 km, so the TWK Swartberg depot no longer matters. The Bloumans option skips Matatiele: Qacha's Nek → Underberg is then ~206 km, so TWK Swartberg is worth confirming if that option is likely. Then Howick (Day 5 km 220, ~140 km on) → Greytown (Day 5 km 309, 1 km from the Coach House).
 - **Day 6, longest gap:** Greytown (km 1) → Dundee (km 270) is about **269 km** with the Isandlwana and Talana out-and-backs, and there's no fuel on the route in between. **Top up at Tugela Ferry Shell**, 3.4 km off the route at km ~75 (a ~7 km round trip). That leaves ~195 km to Dundee, within range but tight. Backup: **Nqutu (TotalEnergies)**, about 15 km past Isandlwana on tar (a ~30 km detour). Fill up at Greytown on the evening of Day 5.
 - **Day 7:** Newcastle → Volksrust (km 135) → Standerton (km 233) → home (123 km). OpenStreetMap shows no station in Wakkerstroom or Amersfoort, which is why the route goes back through Volksrust after lunch.
@@ -128,7 +129,7 @@ About 70 points were checked on Esri World Imagery (zoom 17–18, roughly 1 m pe
 - [ ] If the Bloumans option is likely, confirm Ramatseliso's Gate opening hours. It's a small post and SARS doesn't publish its hours. Expect to reach it mid-afternoon after ~160 km and the pass.
 - [ ] Book Bernliz Guest House (+266 5636 8872 / 6220 0678, bernlizreservations@gmail.com). Its exact position isn't published: the waypoint is a placeholder at Katse Village (-29.3352, 28.4797), about 16 minutes' walk from the Botanical Garden. Move it to the real spot and ask whether they serve dinner.
 - [ ] Choose a Day 2 variant (the user's line or More Dirt), then archive the other.
-- [ ] Before the trip, confirm current conditions for Sani, Elandskraal and the Day 7 passes (Schuinshoogte, Mollshoogte, Barrowfield), and fuel at Semonkong and Thaba-Tseka.
+- [ ] Before the trip, confirm current conditions for Sani, Elandskraal and the Day 7 passes (Schuinshoogte, Mollshoogte, Barrowfield), and fuel at Katse village, Semonkong and Thaba-Tseka (Semonkong decides whether the Mohale detour is ridden).
 
 ## How the routes were built
 
